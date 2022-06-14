@@ -1,7 +1,7 @@
 ## [Home](Home)
 
-##[Instalaciones](Instalaciones)
+## [Instalaciones](Instalaciones)
 
 ## [About](About)
 
-##[Contact](Contact)
+## [Contact](Contact)
