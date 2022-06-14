@@ -3,4 +3,4 @@
 Bienvenidos
 
 ### Para mayor información
-Escríbame aquí
+[Escríbame Aquí](Contact)
